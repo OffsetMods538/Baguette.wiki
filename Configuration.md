@@ -7,7 +7,7 @@ If you mess something up and want to go back to the default values you have to:
 4. The configuration file has been restored with the default values.
 <br>
 <br>
-These are all the configuration options for the game:
+These are all the configuration options for the mod:
 
 1. tnt-baguette-explosion-strength:
 
