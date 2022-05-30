@@ -24,4 +24,13 @@ Recipe:
 <br>
 <br>
 
-### more soon
+### TNT Baguette
+
+Explodes with the power of an End Crystal.
+
+Configuration:
+    See [Configuration](https://github.com/OffsetMonkey538/Baguette/wiki/Configuration)
+
+<br>
+
+Recipe:TODO
